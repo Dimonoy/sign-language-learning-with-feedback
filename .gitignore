@@ -1,0 +1,6 @@
+# Pyython files
+__pycache__/
+
+# Environment
+.venv/
+.env
