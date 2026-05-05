@@ -1,6 +1,10 @@
 # Pyython files
 __pycache__/
+.ipynb_checkpoints/
 
 # Environment
 .venv/
 .env
+
+# Data
+data/
