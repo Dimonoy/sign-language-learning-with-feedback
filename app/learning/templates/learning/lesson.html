@@ -1,0 +1,23 @@
+{% load component_tags %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASL Learning Prototype</title>
+    <link rel="stylesheet" href="{% static 'learning/styles.css' %}">
+</head>
+<body>
+    <main class="main">
+        {% component "progress_header" current_step=1 total_steps=lessons|length %}{% endcomponent %}
+        {% component "lesson_card" word=first_lesson.word description=first_lesson.description %}{% endcomponent %}
+        {% component "camera_panel" %}{% endcomponent %}
+        {% component "lesson_controls" prev_disabled=True %}{% endcomponent %}
+    </main>
+
+    {{ lessons|json_script:"lesson-data" }}
+    {{ match_threshold|json_script:"match-threshold" }}
+    <script src="{% static 'learning/app.js' %}" defer></script>
+</body>
+</html>

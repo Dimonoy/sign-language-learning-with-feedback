@@ -1,0 +1,114 @@
+{
+  "en": {
+    "step_of": "Step {current} of {total}",
+    "reference_video_aria": "Reference sign video",
+    "online": "online",
+    "offline": "offline",
+    "previous": "Previous",
+    "skip": "Skip",
+    "next": "Next",
+    "keep_signing": "Keep signing. Waiting for a matching prediction…",
+    "malformed_payload": "Received malformed websocket payload.",
+    "camera_access_failed": "Camera access failed. Please allow camera permissions.",
+    "great_detected": "Great! {label} detected ({confidence}%).",
+    "detected_keep_trying": "Detected {label} ({confidence}%). Keep trying {target}.",
+    "completed_lessons": "You completed all 5 lesson steps.",
+    "performance": "| {throughput} inf/s, {ms} ms",
+    "lessons": {
+      "1": {
+        "word": "HELLO",
+        "description": "Greeting someone when you meet them for the first time."
+      },
+      "2": {
+        "word": "THANK YOU",
+        "description": "Expressing gratitude in everyday interactions."
+      },
+      "3": {
+        "word": "PLEASE",
+        "description": "Making a polite request."
+      },
+      "4": {
+        "word": "YES",
+        "description": "Confirming agreement or affirmation."
+      },
+      "5": {
+        "word": "NO",
+        "description": "Expressing disagreement or negation."
+      }
+    }
+  },
+  "kr": {
+    "step_of": "{total}단계 중 {current}단계",
+    "reference_video_aria": "참고 수어 영상",
+    "online": "온라인",
+    "offline": "오프라인",
+    "previous": "이전",
+    "skip": "건너뛰기",
+    "next": "다음",
+    "keep_signing": "계속 수어를 해보세요. 일치하는 예측을 기다리는 중…",
+    "malformed_payload": "잘못된 웹소켓 페이로드를 받았습니다.",
+    "camera_access_failed": "카메라 접근에 실패했습니다. 카메라 권한을 허용해 주세요.",
+    "great_detected": "좋아요! {label} 감지됨 ({confidence}%).",
+    "detected_keep_trying": "{label} 감지됨 ({confidence}%). {target}를 계속 시도해 보세요.",
+    "performance": "| {throughput} inf/s, {ms} ms",
+    "lessons": {
+      "1": {
+        "word": "안녕하세요",
+        "description": "처음 만난 사람에게 인사할 때 사용하는 표현입니다."
+      },
+      "2": {
+        "word": "감사합니다",
+        "description": "일상적인 상황에서 고마움을 표현합니다."
+      },
+      "3": {
+        "word": "부탁해요",
+        "description": "정중하게 부탁할 때 사용하는 표현입니다."
+      },
+      "4": {
+        "word": "네",
+        "description": "동의하거나 긍정을 나타냅니다."
+      },
+      "5": {
+        "word": "아니요",
+        "description": "부정하거나 동의하지 않음을 나타냅니다."
+      }
+    }
+  },
+  "japanese": {
+    "step_of": "{total}ステップ中 {current}ステップ",
+    "reference_video_aria": "手話の参考動画",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "previous": "前へ",
+    "skip": "スキップ",
+    "next": "次へ",
+    "keep_signing": "手話を続けてください。一致する予測を待っています…",
+    "malformed_payload": "不正な WebSocket ペイロードを受信しました。",
+    "camera_access_failed": "カメラにアクセスできません。カメラ権限を許可してください。",
+    "great_detected": "いいですね！ {label} を検出しました（{confidence}%）。",
+    "detected_keep_trying": "{label} を検出しました（{confidence}%）。{target} を続けてみましょう。",
+    "performance": "| {throughput} inf/s, {ms} ms",
+    "lessons": {
+      "1": {
+        "word": "こんにちは",
+        "description": "初めて会う相手にあいさつするときに使います。"
+      },
+      "2": {
+        "word": "ありがとう",
+        "description": "日常のやり取りで感謝を伝える表現です。"
+      },
+      "3": {
+        "word": "お願いします",
+        "description": "丁寧にお願いするときに使う表現です。"
+      },
+      "4": {
+        "word": "はい",
+        "description": "同意や肯定を示します。"
+      },
+      "5": {
+        "word": "いいえ",
+        "description": "否定や不同意を示します。"
+      }
+    }
+  }
+}
